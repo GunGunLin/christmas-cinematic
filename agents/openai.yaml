@@ -1,0 +1,4 @@
+interface:
+  display_name: "电影级圣诞树动画"
+  short_description: "制作圣诞树三维网页、星尘运镜、逐件凝成动画和逐帧导出成片"
+  default_prompt: "用 $christmas-cinematic 做一版绿红金圣诞树动画，让星尘展开为螺旋星云，并导出手机可播放的 9:16 成片。"

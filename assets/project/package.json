@@ -1,0 +1,17 @@
+{
+  "name": "pink-christmas",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "render": "node scripts/render.mjs",
+    "setup:hands": "node scripts/fetch-hand-model.mjs"
+  },
+  "dependencies": {
+    "three": "0.183.2",
+    "playwright-core": "1.58.2",
+    "@mediapipe/tasks-vision": "0.10.32",
+    "@fontsource/cormorant-garamond": "^5.2.0"
+  }
+}

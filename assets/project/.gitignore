@@ -1,0 +1,5 @@
+node_modules/
+.DS_Store
+*.mp4.h264
+*.in-progress.mp4
+assets/hand_landmarker.task

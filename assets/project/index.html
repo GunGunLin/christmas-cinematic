@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pink Christmas</title><link rel="icon" href="data:,">
+<script type="importmap">
+{"imports":{"three":"/node_modules/three/build/three.webgpu.js","three/webgpu":"/node_modules/three/build/three.webgpu.js","three/tsl":"/node_modules/three/build/three.tsl.js","three/addons/":"/node_modules/three/examples/jsm/","@mediapipe/tasks-vision":"/node_modules/@mediapipe/tasks-vision/vision_bundle.mjs"}}
+</script>
+<link rel="stylesheet" href="/src/style.css">
+</head>
+<body><canvas id="frame" aria-label="Pink Christmas 三维场景"></canvas>
+<main id="controls">
+  <header><span class="mark" aria-hidden="true">✧</span><strong id="production">Pink Christmas</strong><button id="full" title="全屏" aria-label="全屏">⛶</button></header>
+  <nav class="mode themes" aria-label="配色"><a class="button" id="theme-pink" href="/">粉金</a><a class="button" id="theme-classic" href="/?theme=classic">经典</a></nav>
+  <section class="mode"><button id="film" aria-pressed="true">电影</button><button id="hands" aria-pressed="false">互动</button></section>
+  <section id="transport"><input class="timeline" id="scrub" type="range" min="0" max="20" step=".01" value="0" aria-label="时间轴"><div class="row"><button id="play">播放</button><output id="time">00:00 / 00:20</output></div></section>
+  <section id="interactive" hidden>
+    <div class="row"><button id="camera-toggle">启用手势</button><button id="form">解构</button></div>
+    <video id="camera-feed" muted playsinline hidden></video>
+    <p id="gesture-help">拖动旋转。握拳聚合，张掌解构，捏合查看照片。</p>
+    <label class="button upload">添加照片<input id="photos" type="file" accept="image/*" multiple></label>
+    <ul id="gallery"></ul>
+  </section>
+  <section class="row foot"><label class="button upload">上传音乐<input id="music" type="file" accept="audio/mpeg,.mp3"></label><button id="mute" aria-pressed="false">静音</button></section>
+  <p id="status" role="status">正在初始化 WebGPU…</p>
+</main>
+<script type="module" src="/src/main.js"></script></body></html>
